@@ -21,6 +21,7 @@ class DatabaseSeeder extends Seeder
             CategorySeeder::class,
             TypeSeeder::class,
             RuknAlDinLocationsSeeder::class,
+            SeasonalLicense2026LocationsSeeder::class,
         ]);
     }
 }
